@@ -6,7 +6,9 @@ Welcome to the EMC_post_refactor wiki!
  * Wen Meng(Wen.Meng@noaa.gov) 
  * Hui-ya Chuang(Hui-ya.Chuang@noaa.gov) 
 
-# Update branch develop with your changes  
+# Branch develop Updates  
+
+# Integrate your changes in branch develop 
   Please refer to [the procedure of contributing changes in branch develop at UPP main repository](https://github.com/NOAA-EMC/EMC_post/wiki/UPP-Code-Development#contribute-changes-in-upp-main-development-branch-develop)  
   ** Any one from the list of code managers has authority merging the pull request and notify the rest of code manager for the new commit.
 
