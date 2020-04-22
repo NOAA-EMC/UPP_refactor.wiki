@@ -1,10 +1,10 @@
 Welcome to the EMC_post_refactor wiki!
 
 # Code managers  
- *  Bo Cui  
- *  Jesse Meng  
- * Wen Meng  
- * Hui-ya Chuang  
+ *  Bo Cui(Bo.Cui@noaa.gov)
+ *  Jesse Meng(Jesse.Meng@noaa.gov)  
+ * Wen Meng(Wen.Meng@noaa.gov) 
+ * Hui-ya Chuang(Hui-ya.Chuang@noaa.gov) 
 
 # Update branch develop with your changes  
   Please refer to [the procedure of contributing changes in branch develop at UPP main repository](https://github.com/NOAA-EMC/EMC_post/wiki/UPP-Code-Development#contribute-changes-in-upp-main-development-branch-develop)  
