@@ -11,5 +11,6 @@ Welcome to the EMC_post_refactor wiki!
   git remote -v
   git fetch upstream
   git merge upstream/develop
+  ** If there are any conflicts, solve and commit. 
   git push origin
  ```
