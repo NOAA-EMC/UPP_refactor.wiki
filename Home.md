@@ -8,7 +8,7 @@ Welcome to the EMC_post_refactor wiki!
 
 # Branch develop Updates  
   The branch develop is the main develop branch for UPP re-engineering. There are two categories of commits in branch develop:  
-* Syncing the changes from the UPP main repository (NOAA-EMC/EMC_post).
+* Syncing the changes from the UPP main repository (NOAA-EMC/EMC_post) (See [here](https://github.com/NOAA-EMC/EMC_post_refactor/wiki#sync-branch-develop-with-the-latest-changes-from-upp-main-repositorynoaa-emcemc_post) for procedure).
 * Integrating the changes of UPP refactoring.  
 
 # Integrate your changes in branch develop 
